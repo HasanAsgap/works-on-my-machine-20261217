@@ -10,6 +10,7 @@ LINE = (
 
 def main() -> None:
     output = Path("/output/entry.txt")
+    assert 1 <= len(LINE) <= 280
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(LINE + "\n", encoding="utf-8")
 
